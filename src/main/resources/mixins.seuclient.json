@@ -1,0 +1,7 @@
+{
+  "package": "com.seuclient.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.7",
+  "refmap": "mixins.seuclient.refmap.json",
+  "client": ["MixinEntityRenderer", "MixinTileEntityRendererDispatcher"]
+}
